@@ -1,35 +1,3 @@
-# Product Backlog
-
-## Core Features
-- User authentication (login / logout)
-- Overview dashboard for spending and insights
-- Add, edit, and delete transactions
-- Categorize expenses (Food, Transport, Entertainment, Subscriptions)
-- Search and filter transactions by name, category, or date
-
-## Analytics & Insights
-- Daily spending summary
-- Monthly spending overview
-- Compare current month spending with previous month
-- Top expense categories with percentages
-- Analytics charts for spending trends
-
-## Banking & Integration
-- Mock banking integration using TrueLayer Mock Bank
-- Secure API communication between frontend and backend
-- Transaction synchronization from mock bank
-
-## AI & Smart Features
-- Smart alerts for overspending in specific categories
-- AI-based insights (or rule/token-based logic if AI is limited)
-
-## Technical & Infrastructure
-- API-first backend architecture
-- Authentication and basic security mechanisms
-- Performance optimization
-- Responsive UI across devices
-- Deployment and environment configuration
-
 # Product Backlog – Sprint 1
 
 ## 🧩 PB-01: Frontend Prototype (Figma-based)
@@ -61,4 +29,4 @@ The prototype represents the main user flows, screens, and overall UI structure 
 ![Screen 4](imag/4.png)
 
 ### Figma Prototype Link
-https://www.figma.com/file/XXXXXXXXXX
+https://www.figma.com/design/0nz5o8xSv24xzmvi3Qf5ll/Untitled?node-id=0-1&t=Hm8DZDbE62sx0Fb1-1
