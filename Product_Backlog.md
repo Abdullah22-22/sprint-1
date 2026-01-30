@@ -53,10 +53,12 @@ The prototype represents the main user flows, screens, and overall UI structure 
 - UI screenshots stored in the repository
 
 ### Screenshots
-![Wallet Management](docs/images/manage-wallet.png)  
-![Login Screen](docs/images/screenshot-login.png)  
-![Dashboard](docs/images/screenshot-dashboard.png)  
-![Additional Screens](docs/images/screenshot-extra.png)
+
+![Wallet Management](imag/mange%20wallet.png)
+![Screen 1](imag/1.png)
+![Screen 2](imag/2.png)
+![Screen 3](imag/3.png)
+![Screen 4](imag/4.png)
 
 ### Figma Prototype Link
 https://www.figma.com/file/XXXXXXXXXX
